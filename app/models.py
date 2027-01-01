@@ -99,7 +99,7 @@ class Payment(Base):
     __tablename__= "payments"
 
     id = Column(Integer, primary_key=True)
-    order_id = Column(Integer, ForeignKey(order.id), nullable=False, index=True)
+    order_id = Column(Integer, ForeignKey("order.id"), nullable=False, index=True)
     provider = Column(String(30), nullable=False, default="payhere")
     provider_payment_id = Column(String(200), nullable=True)
     amount = Column(String(3), default="USD", nullable=False)
