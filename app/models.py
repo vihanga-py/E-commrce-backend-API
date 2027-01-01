@@ -102,7 +102,7 @@ class Payment(Base):
     order_id = Column(Integer, ForeignKey("order.id"), nullable=False, index=True)
     provider = Column(String(30), nullable=False, default="payhere")
     provider_payment_id = Column(String(200), nullable=True)
-    amount = Column(String(3), default="USD", nullable=False)
+    amount = Column(String(3), default="LKR", nullable=False)
     status = Column(String(30), default="pending", nullable=False)
 
     created_at= Column(
